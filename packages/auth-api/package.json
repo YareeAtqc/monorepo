@@ -12,5 +12,6 @@
   },
   "dependencies": {
     "@yareeatqc/api-client": "^1.0.1"
-  }
+  },
+  "gitHead": "363b7e30992b57200d872ef235666f505e2e6bb2"
 }

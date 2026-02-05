@@ -12,5 +12,6 @@
   },
   "dependencies": {
     "axios": "^1.13.4"
-  }
+  },
+  "gitHead": "363b7e30992b57200d872ef235666f505e2e6bb2"
 }

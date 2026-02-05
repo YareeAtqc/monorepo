@@ -1,0 +1,27 @@
+{
+  "name": "monorepo",
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "lerna run build",
+    "clean": "lerna run clean",
+    "release": "lerna publish"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/YareeAtqc/monorepo.git"
+  },
+  "bugs": {
+    "url": "https://github.com/YareeAtqc/monorepo/issues"
+  },
+  "homepage": "https://github.com/YareeAtqc/monorepo#readme",
+  "devDependencies": {
+    "@types/node": "^25.2.1",
+    "dotenv": "^17.2.3",
+    "lerna": "^9.0.3",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3"
+  }
+}
