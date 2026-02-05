@@ -1,0 +1,16 @@
+{
+  "name": "@yareeatqc/auth-api",
+  "version": "1.0.1",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --dts --format esm,cjs",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@yareeatqc/api-client": "^1.0.1"
+  }
+}
