@@ -1,6 +1,6 @@
 {
   "name": "@yareeatqc/auth-api",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "publishConfig": {
@@ -11,7 +11,7 @@
     "clean": "rm -rf dist"
   },
   "dependencies": {
-    "@yareeatqc/api-client": "^1.0.1"
+    "@yareeatqc/api-client": "^1.0.2"
   },
   "gitHead": "363b7e30992b57200d872ef235666f505e2e6bb2"
 }
