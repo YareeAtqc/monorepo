@@ -1,8 +1,20 @@
 {
   "name": "@yareeatqc/api-client",
   "version": "1.0.2",
-  "main": "dist/index.js",
+  "main": "dist/index.cjs",
+  "module": "dist/index.mjs",
   "types": "dist/index.d.ts",
+
+  "exports": {
+    ".": {
+      "require": "./dist/index.cjs",
+      "import": "./dist/index.mjs",
+      "types": "./dist/index.d.ts"
+    }
+  },
+
+  "files": ["dist"],
+
   "publishConfig": {
     "registry": "https://npm.pkg.github.com"
   },
@@ -12,6 +24,5 @@
   },
   "dependencies": {
     "axios": "^1.13.4"
-  },
-  "gitHead": "363b7e30992b57200d872ef235666f505e2e6bb2"
+  }
 }
