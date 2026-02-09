@@ -1,10 +1,9 @@
 {
   "name": "@yareeatqc/auth-api",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "main": "dist/index.cjs",
   "module": "dist/index.mjs",
   "types": "dist/index.d.ts",
-
   "exports": {
     ".": {
       "require": "./dist/index.cjs",
@@ -12,9 +11,9 @@
       "types": "./dist/index.d.ts"
     }
   },
-
-  "files": ["dist"],
-
+  "files": [
+    "dist"
+  ],
   "publishConfig": {
     "registry": "https://npm.pkg.github.com"
   },
@@ -23,6 +22,6 @@
     "clean": "rm -rf dist"
   },
   "dependencies": {
-    "@yareeatqc/api-client": "^1.0.2"
+    "@yareeatqc/api-client": "^1.0.3"
   }
 }
